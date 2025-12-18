@@ -1,1 +1,76 @@
 /* Styles CSS */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Header Box */
+.hbox {
+    display: flex;
+    background-color: aliceblue;
+    color: blue;
+    font-size: x-large;
+    padding: 10px;
+}
+
+/* Upper Middle Box */
+.umbox {
+    background-color: darkblue;
+    padding: 10px;
+}
+
+.um1s1,
+.um2s1,
+.um3s1,
+.um4s1,
+.um5s1 {
+    color: azure;
+}
+
+.um1s2,
+.um2s2,
+.um3s2,
+.um4s2,
+.um5s2 {
+    color: azure;
+    font-size: 25px;
+    padding-bottom: 5px;
+}
+
+/* Lower Middle Box & Footer Box */
+.lmbox {
+    background-color: aliceblue;
+    padding: 10px;
+}
+
+.lm1s2,
+.fbox1s2 {
+    font-size: 25px;
+    padding-bottom: 10px;
+}
+
+.lm2s2,
+.fbox2s2 {
+    font-size: 30px;
+}
+
+.fbox {
+    background-color: gray;
+    padding: 10px;
+}
+
+
+/* Overrides */
+.um3s2 {
+    font-size: 45px;
+}
+
+.um5s1 {
+    padding-top: 5px;
+}
+
+.lm1s2 {
+    color: aquamarine;
+}
